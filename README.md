@@ -7,7 +7,7 @@
 <h2 align="left">About Me</h2>
 
 <p align="left">
-I’m a data scientist and AI developer with 15 years of engineering experience and passion for solving problems through data. I help businesses predict outcomes, optimize operations and automate workflows with custom AI solutions.
+I’m a Data Scientist and AI Engineer with 15 years of engineering experience and passion for solving problems through data. I help businesses predict outcomes, optimize operations and automate workflows with custom AI solutions.
 </p>
 
 <p align="left">
